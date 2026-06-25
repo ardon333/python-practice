@@ -1,0 +1,27 @@
+{
+  "name": "Ardon Kotey",
+  "age": 23,
+  "student": true,
+  "university": "University of Colorado Boulder",
+  "degree": "MS Computer Science",
+  "skills": [
+    "Python",
+    "SQL",
+    "Machine Learning",
+    "Data Science"
+  ],
+  "projects": [
+    {
+      "title": "Healthcare AI Chatbot",
+      "status": "Completed"
+    },
+    {
+      "title": "Cybersecurity News Aggregator",
+      "status": "In Progress"
+    }
+  ],
+  "contact": {
+    "email": "ardon@example.com",
+    "city": "Boulder"
+  }
+}

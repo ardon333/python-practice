@@ -1,0 +1,10 @@
+{% extends "/inheritance/base.html" %} 
+
+
+{%block content %}
+<h1>This page was requested for {{buddy}}</h1>
+<h1>Before variable : {{buddy}}</h1>
+<h2>After variable : {{buddy| upper }}</h2>
+<a href="{{url_for('static',filename='plane.jpg')}}">Here</a>
+{% endblock %}
+ 

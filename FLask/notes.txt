@@ -1,0 +1,39 @@
+
+
+
+
+
+************************
+5. template inheritance
+
+{% extends "/inheritance/base.html" %}
+
+
+{% block content %}
+<h1>This is the about page</h1>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis ducimus dolorem officia, deleniti voluptatem qui! Cumque enim veritatis voluptates ipsam accusantium recusandae a, doloremque distinctio delectus nemo, ipsa maiores nisi!</p>
+{%endblock %}
+
+in this case jinja first loads base.html, then it finds the block content in there and it see about.html which is the child overrides 
+content or no , yes it does, so it replaces that with the child content and prepres the final html
+
+************************
+
+6.template filters
+
+{# Example of a basic filter #}
+{{ "hello world" | upper }}
+
+{# Example of a filter with arguments #}
+{{ [1, 2, 3] | join(', ') }}
+
+{# Example of chained filters #}
+{{ " hello world " | upper | trim }}
+
+
+************************
+
+
+7. to connect different html files 
+{{url_for('second.html')}}
+<a href="{{url_for('signup')}}">Click here</a> #this is the function in my python file def signup()

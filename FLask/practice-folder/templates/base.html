@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Landing page</title>
+  </head>
+  <body>
+    <h1>Welcome to the site</h1>
+    <h2>Hello {{language}}</h2>
+
+    <ul>
+      The subjects are {% for x in subject%}
+      <li>{{x}}</li>
+
+      {% endfor %}
+    </ul>
+
+    {% block content %} 
+    
+    {% endblock %}
+  </body>
+</html>
